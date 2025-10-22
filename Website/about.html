@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — THREATCAPPED</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="bg-ash"></canvas>
+  <!-- Top Bar / Logo -->
+  <header class="topbar">
+    <div class="wrap topwrap">
+      <div class="logo-plate">
+        <span class="logo">THREATCAPPED</span>
+      </div>
+      <div class="header-actions">
+<button class="account-btn" aria-label="Account" onclick="openAccountModal()"><span class="acct-initial" aria-hidden="true">AC</span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="wrap">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="about.html">About Us</a></li>
+        <li><a href="#roster">Roster</a></li>
+        <li><a href="#recruitment">Recruitment</a></li>
+        <li><a href="#consumes">Consumes</a></li>
+        <li><a href="#economy">Economy</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="wrap">
+      <section class="upcoming-raids" aria-labelledby="about-title">
+        <h1 id="about-title" class="section-title">About ThreatCapped</h1>
+        <p style="color:#cfd6e2; max-width:70ch; margin:6px 0 2px;">
+          ThreatCapped is a Vanilla (Classic Era) raiding guild focused on clean execution and speed clears. We value discipline, prep, and good vibes — pull fast, parse high, respect everyone’s time.
+        </p>
+      </section>
+
+      <section class="panel-grid" style="margin-top:20px;">
+        <article class="panel">
+          <h3><span class="icon">🔥</span> Origins</h3>
+          <p>Formed by a mix of private-server veterans and Classic launch raiders, we started pugging MC for fun — then realized we loved optimizing routes, comp, and cooldowns. "ThreatCapped" became the rallying cry for tanks and DPS who play on the edge without going over.</p>
+        </article>
+        <article class="panel">
+          <h3><span class="icon">⚔️</span> Philosophy</h3>
+          <ul class="bullet-list">
+            <li>Preparation beats improvisation — logs, consumes, world buffs.</li>
+            <li>Accountability without ego — we coach, we don’t flame.</li>
+            <li>Speed through consistency — fewer wipes, smarter routes.</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3><span class="icon">🏆</span> Notable Times</h3>
+          <ul class="bullet-list">
+            <li>MC sub-45, BWL sub-35 (goal pace).</li>
+            <li>AQ40 weeklies with split comps.</li>
+            <li>Naxx progression focused on clean 1-shots.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="panel-grid">
+        <article class="panel">
+          <h3><span class="icon">📅</span> Schedule</h3>
+          <ul class="bullet-list">
+            <li>Raid Nights: Tue/Thu 19:30–23:00 Server</li>
+            <li>Speed Clears: Sat 19:00 Server (when on farm)</li>
+            <li>Off-Nights: ZG, world bosses, buff runs</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3><span class="icon">🎁</span> Loot & Requirements</h3>
+          <ul class="bullet-list">
+            <li>Loot: LC with transparent notes + soft-res on filler.</li>
+            <li>Reqs: Consumes, enchants, DBM/WA, working mic, logs on request.</li>
+            <li>Standards: Show up on time, stay buffed, listen on pulls.</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3><span class="icon">🧭</span> Leadership</h3>
+          <p>Officer core includes ex-hardcore tanks, healing leads, and speed-route enjoyers. We iterate weekly based on logs and community feedback to keep things sharp and enjoyable.</p>
+        </article>
+      </section>
+
+      <section class="panel-grid">
+        <article class="panel" style="grid-column: 1 / -1;">
+          <h3><span class="icon">📣</span> Join Us</h3>
+          <p>If you thrive under a timer, love clean play, and want a respectful team that moves quickly, we’d love to trial you. Hit the Discord below and post logs — we review fast.</p>
+          <a class="btn discord" href="#" target="_blank" rel="noopener">Connect on Discord</a>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="socials">
+        <a href="#" aria-label="Twitter" class="social">Ⓧ</a>
+        <a href="#" aria-label="YouTube" class="social">▶</a>
+        <a href="#" aria-label="Twitch" class="social">✦</a>
+      </div>
+      <small>© ThreatCapped. Fan-made site for a World of Warcraft Classic guild.</small>
+    </div>
+  </footer>
+
+  <!-- Account Modal -->
+  <div id="accountModal" class="modal">
+    <div class="modal-content account">
+      <span class="close" onclick="closeAccountModal()">&times;</span>
+      <h3>Account</h3>
+      <form id="accountForm">
+        <input type="text" id="acctName" placeholder="Display Name" required>
+        <input type="email" id="acctEmail" placeholder="Email" required>
+        <button type="submit">Save Account</button>
+      </form>
+      <div class="account-section">
+        <h4>Characters</h4>
+        <form id="addCharacterForm" class="char-form" onsubmit="return false;">
+          <input type="text" id="charName" placeholder="Character Name">
+          <select id="charClass">
+            <option value="">Class</option>
+            <option>Warrior</option>
+            <option>Mage</option>
+            <option>Priest</option>
+            <option>Rogue</option>
+            <option>Hunter</option>
+            <option>Warlock</option>
+            <option>Druid</option>
+            <option>Paladin</option>
+            <option>Shaman</option>
+          </select>
+          <select id="charRole">
+            <option value="">Role</option>
+            <option>Tank</option>
+            <option>Healer</option>
+            <option>DPS</option>
+          </select>
+          <button type="button" id="addCharacterBtn">Add Character</button>
+        </form>
+        <ul id="charList" class="char-list"></ul>
+      </div>
+      <div class="account-section">
+        <h4>My Signups</h4>
+        <ul id="signupHistory" class="signup-history"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast / Confirmation -->
+  <div id="confirmationMessage" class="confirmation-message">
+    <span id="confirmationText"></span>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
